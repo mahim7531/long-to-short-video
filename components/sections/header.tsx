@@ -75,7 +75,7 @@ export function Header() {
                     Dashboard
                   </Button>
                 </Link>
-                <UserButton afterSignOutUrl="/" />
+                <UserButton />
               </>
             ) : (
               <>
@@ -138,7 +138,7 @@ export function Header() {
                   </Button>
                 </Link>
                 <div className="flex justify-center pt-2">
-                  <UserButton afterSignOutUrl="/" />
+                  <UserButton />
                 </div>
               </>
             ) : (

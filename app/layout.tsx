@@ -4,6 +4,8 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ClerkProvider } from "@clerk/nextjs";
 import { dark } from "@clerk/themes";
+import { AuthSync } from "@/components/auth-sync";
+
 
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
@@ -49,8 +51,10 @@ export default function RootLayout({
         )}
       >
         <body className="min-h-full flex flex-col bg-background text-foreground">
+          <AuthSync />
           {children}
         </body>
+
       </html>
     </ClerkProvider>
   );
